@@ -56,7 +56,7 @@ export const otecSEO: Record<string, SEOMetadata> = {
 	"/otec/contacto": {
 		title: "Contacto | CAEMP OTEC - Solicita una Cotización",
 		description:
-			"Contáctanos para cotizar cursos de capacitación y seguridad laboral. Irarrazaval 5225, oficina 1. Tel: +56 9 4476 9378",
+			"Contáctanos para cotizar cursos de capacitación y seguridad laboral. Blas Vial 8727, La Cisterna. Tel: +56 9 4476 9378",
 		keywords: "contacto OTEC, cotización cursos, capacitación Chile",
 	},
 }
@@ -110,7 +110,7 @@ export const crecimientoSEO: Record<string, SEOMetadata> = {
 	"/crecimiento/contacto": {
 		title: "Contacto | Crecimiento - Solicita una Propuesta",
 		description:
-			"Contáctanos para programas de coaching y desarrollo organizacional. Irarrazaval 5225, oficina 1. Tel: +56 9 9884 3486",
+			"Contáctanos para programas de coaching y desarrollo organizacional. Blas Vial 8727, La Cisterna. Tel: +56 9 9884 3486",
 		keywords: "contacto Crecimiento, cotización coaching, programas empresariales Chile",
 	},
 }
@@ -140,7 +140,7 @@ export const plusSEO: Record<string, SEOMetadata> = {
 	"/plus/contacto": {
 		title: "Contacto | CAEMP Plus - Cotiza tus EPP",
 		description:
-			"Solicita cotización de equipos de protección personal. Irarrazaval 5225, oficina 1. Tel: +56 2 2667 6455",
+			"Solicita cotización de equipos de protección personal. Blas Vial 8727, La Cisterna. Tel: +56 2 2667 6455",
 		keywords: "cotización EPP, contacto CAEMP Plus, venta equipos seguridad",
 	},
 }

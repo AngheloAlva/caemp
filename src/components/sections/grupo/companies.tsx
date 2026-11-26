@@ -40,7 +40,7 @@ const companies = [
 		color: "#9b2789", // Púrpura
 		description:
 			"Potenciamos el liderazgo, la comunicación y la colaboración. Diseñamos programas de capacitación y talleres personalizados que fortalecen las habilidades blandas.",
-		address: "Irarrazaval 5225, oficina 1",
+		address: "Blas Vial 8727, La Cisterna, Santiago",
 		email: "grupo@caemp.cl",
 		link: "/crecimiento",
 	},

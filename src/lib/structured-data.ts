@@ -57,8 +57,8 @@ export const grupoCAEMPStructuredData: Organization = {
 	],
 	"address": {
 		"@type": "PostalAddress",
-		"streetAddress": "Irarrazaval 5225, oficina 1",
-		"addressLocality": "Santiago",
+		"streetAddress": "Blas Vial 8727",
+		"addressLocality": "La Cisterna",
 		"addressRegion": "Región Metropolitana",
 		"addressCountry": "CL",
 	},
@@ -94,8 +94,8 @@ export const otecStructuredData: LocalBusiness = {
 	],
 	"address": {
 		"@type": "PostalAddress",
-		"streetAddress": "Irarrazaval 5225, oficina 1",
-		"addressLocality": "Santiago",
+		"streetAddress": "Blas Vial 8727",
+		"addressLocality": "La Cisterna",
 		"addressRegion": "Región Metropolitana",
 		"addressCountry": "CL",
 	},
@@ -127,8 +127,8 @@ export const crecimientoStructuredData: LocalBusiness = {
 	],
 	"address": {
 		"@type": "PostalAddress",
-		"streetAddress": "Irarrazaval 5225, oficina 1",
-		"addressLocality": "Santiago",
+		"streetAddress": "Blas Vial 8727",
+		"addressLocality": "La Cisterna",
 		"addressRegion": "Región Metropolitana",
 		"addressCountry": "CL",
 	},
@@ -160,8 +160,8 @@ export const plusStructuredData: LocalBusiness = {
 	],
 	"address": {
 		"@type": "PostalAddress",
-		"streetAddress": "Irarrazaval 5225, oficina 1",
-		"addressLocality": "Santiago",
+		"streetAddress": "Blas Vial 8727",
+		"addressLocality": "La Cisterna",
 		"addressRegion": "Región Metropolitana",
 		"addressCountry": "CL",
 	},
