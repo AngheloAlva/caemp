@@ -41,7 +41,7 @@ function RouteComponent() {
 							Cotiza tus cursos
 						</h1>
 						<p className="text-lg leading-relaxed text-pretty">
-							Completá el formulario y obtené una cotización personalizada. No dudes en contactarnos
+							Completa el formulario y obtén una cotización personalizada. No dudes en contactarnos
 							si necesitas más información.
 						</p>
 					</div>

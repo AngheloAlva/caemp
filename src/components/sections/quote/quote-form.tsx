@@ -245,7 +245,7 @@ export function QuoteForm({ defaultCourse }: QuoteFormProps) {
 									<field.FieldSet className="w-full">
 										<field.Field>
 											<field.FieldLabel htmlFor={"participans_number"}>
-												Numero de Participantes *
+												Número de Participantes *
 											</field.FieldLabel>
 											<Input
 												type="number"

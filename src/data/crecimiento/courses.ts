@@ -461,7 +461,7 @@ export const courses: Record<string, CrecimientoCourse> = {
 				items: [
 					"Comunicación en tensión",
 					"Negociación colaborativa",
-					"Prevención de malos entendidos",
+					"Prevención de malentendidos",
 				],
 			},
 			modulo4: {
@@ -658,7 +658,7 @@ export const courses: Record<string, CrecimientoCourse> = {
 			modulo1: {
 				titulo: "Fundamentos de la Comunicación Asertiva",
 				items: [
-					"Asertividad vs pasividad vs agresividad",
+					"Asertividad vs. pasividad vs. agresividad",
 					"Lenguaje claro y respetuoso",
 					"Autoconfianza para expresar necesidades",
 				],
@@ -731,7 +731,7 @@ export const courses: Record<string, CrecimientoCourse> = {
 			"Lectoescritura",
 			"Cédula vigente",
 			"Salud compatible",
-			"Conectectividad en modalidad online",
+			"Conectividad en modalidad online",
 		],
 		contenidos: {
 			modulo1: {
@@ -1004,7 +1004,7 @@ export const courses: Record<string, CrecimientoCourse> = {
 		contenidos: {
 			modulo1: {
 				titulo: "Fundamentos de la Gestión del Tiempo",
-				items: ["Mitos sobre productividad", "Ladrones del tiempo", "Urgente vs importante"],
+				items: ["Mitos sobre productividad", "Ladrones del tiempo", "Urgente vs. importante"],
 			},
 			modulo2: {
 				titulo: "Planificación y Priorización",
@@ -1202,7 +1202,7 @@ export const courses: Record<string, CrecimientoCourse> = {
 				titulo: "Comprendiendo la Autoestima",
 				items: [
 					"Componentes cognitivos, emocionales y conductuales",
-					"Autoimagen vs autoconcepto",
+					"Autoimagen vs. autoconcepto",
 					"Influencia del entorno",
 					"Diagnóstico personal",
 				],
@@ -1450,7 +1450,7 @@ export const courses: Record<string, CrecimientoCourse> = {
 				items: [
 					"Visualización de identidad futura",
 					"Definición de valores",
-					"Ejercicio: Yo presente vs yo deseado",
+					"Ejercicio: Yo presente vs. yo deseado",
 					"Ser auténtico",
 				],
 			},

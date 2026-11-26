@@ -44,7 +44,7 @@ export const courses: Record<string, OtecCourse> = {
 			"Conducción en pendientes y según el suelo.",
 		],
 		methodology: [
-			"Clases expositivas interactivas apoyadas por análisis reales de accidentes corporativos para fomentar el debate sobre malas prácticas. Actividades individuales en circuito cerrado, pista de pruebas acondicionadas o terreno natural autorizado.",
+			"Clases expositivas interactivas apoyadas por análisis reales de accidentes corporativos para fomentar el debate sobre malas prácticas. Actividades individuales en circuito cerrado, pista de pruebas acondicionada o terreno natural autorizado.",
 		],
 	},
 	"tecnicas-de-cabalgata-segura-y-prevencion-de-riesgos-en-alta-montana": {
@@ -65,7 +65,7 @@ export const courses: Record<string, OtecCourse> = {
 			"Uso obligatorio de elementos de protección personal mínimos.",
 		],
 		theoreticalContent: [
-			"Introducción y Etiología del equino. Conceptos básicos y evolución del uso del equipo en la montaña.",
+			"Introducción y Etología del equino. Conceptos básicos y evolución del uso del equipo en la montaña.",
 			"Psicología y salud del animal.",
 			"Equipamiento, aperos y ensillado.",
 			"Tipos de monturas.",
@@ -142,35 +142,35 @@ export const courses: Record<string, OtecCourse> = {
 		],
 		preRequisites: [
 			"Manejo de lectoescritura.",
-			"Mayor de 14 años. con autorización de padres o tutores.",
+			"Mayor de 14 años, con autorización de padres o tutores.",
 		],
 		theoreticalContent: [
 			"Módulo 1: Introducción a los primeros auxilios avanzados. Roles y responsabilidades del primer respondiente en situaciones de emergencia. Comunicación en situaciones de emergencia.",
 			"Módulo 2: Evaluación inicial del paciente. Valoración primaria y secundaria. Evaluación de signos vitales. Técnicas de examen físico.",
-			"Módulo 3: Soporte vital básico. Reanimación cardiopulmonar (RCP).Desfibrilación externa automatizada (DEA).",
+			"Módulo 3: Soporte vital básico. Reanimación cardiopulmonar (RCP). Desfibrilación externa automatizada (DEA).",
 			"Módulo 4: Control de hemorragias. Identificación de diferentes tipos de hemorragias. Técnicas para controlar hemorragias externas. Identificación y tratamiento de hemorragias internas.",
 			"Módulo 5: Chaleco para maniobra de Heimlich. Identificación de obstrucciones de las vías respiratorias.",
 			"Módulo 6: Inmovilización y traslado. Técnicas de inmovilización de extremidades y columna vertebral. Técnicas de transporte y traslado de pacientes. Consideraciones especiales para pacientes con lesiones graves.",
-			"Módulo 7: Lesiones traumáticas y médicas Identificación y tratamiento de lesiones traumáticas como fracturas, esguinces, luxaciones y quemaduras Identificación y tratamiento de emergencias médicas como ataques cardíacos, derrames cerebrales y convulsiones.",
+			"Módulo 7: Lesiones traumáticas y médicas. Identificación y tratamiento de lesiones traumáticas como fracturas, esguinces, luxaciones y quemaduras. Identificación y tratamiento de emergencias médicas como ataques cardíacos, derrames cerebrales y convulsiones.",
 			"Módulo 8: Emergencias ambientales. Identificación y tratamiento de emergencias ambientales como hipotermia, golpe de calor y picaduras de animales venenosos.",
 			"Módulo 9: Psicología de emergencias. Identificación y manejo de pacientes en estado de shock, crisis emocional. Consideraciones especiales para pacientes en situaciones traumáticas.",
 		],
 		practicalContent: [],
 		methodology: [
-			"El curso se desarrolla mediante exposiciones orales del relator en los distintos temas, apoyado con recursos audiovisuales y equipamiento correspondiente. Cada capítulo será complementado con preguntas y ejemplos a los alumnos ,utilizando la metodología de aprendizaje basado en problemas para evaluar el grado de conocimiento que se adquiere del tema y para motivar su participación.",
+			"El curso se desarrolla mediante exposiciones orales del relator en los distintos temas, apoyado con recursos audiovisuales y equipamiento correspondiente. Cada capítulo será complementado con preguntas y ejemplos a los alumnos, utilizando la metodología de aprendizaje basado en problemas para evaluar el grado de conocimiento que se adquiere del tema y para motivar su participación.",
 			"Las actividades teóricas y prácticas estarán a cargo del relator.",
 		],
 	},
 	"curso-conduccion-y-mantenimiento-de-grua-horquilla": {
 		id: 3,
 		slug: "curso-conduccion-y-mantenimiento-de-grua-horquilla",
-		title: "CURSO CONDUCCIÓN Y MANTENCION DE GRÚA HORQUILLA",
+		title: "CURSO CONDUCCIÓN Y MANTENCIÓN DE GRÚA HORQUILLA",
 		images: [
 			"curso-conduccion-y-mantenimiento-de-grua-horquilla.jpg",
 			"curso-conduccion-y-mantenimiento-de-grua-horquilla-2.jpg",
 		],
 		competencies: [
-			"Al finalizar el curso, los participantes habrán adquirido conocimientos técnicos sobre la grúa horquilla y sus controles, así como habilidades practicas para operar el equipo de manera segura y precisa.",
+			"Al finalizar el curso, los participantes habrán adquirido conocimientos técnicos sobre la grúa horquilla y sus controles, así como habilidades prácticas para operar el equipo de manera segura y precisa.",
 		],
 		directedTo: [
 			"Colaboradores que, según sus labores, requieren realizar trabajos con grúa horquilla de manera segura y eficiente",
@@ -199,7 +199,7 @@ export const courses: Record<string, OtecCourse> = {
 			"El contenido práctico de un curso de grúa horquilla se enfoca en familiarizar a los participantes con el equipo y sus controles, así como en desarrollar habilidades de manejo y maniobras precisas. Durante el curso, se realizan ejercicios y simulaciones de situaciones laborales para que los participantes puedan aplicar los conocimientos adquiridos. Se hace hincapié en prácticas seguras, prevención de riesgos y cumplimiento de normas de seguridad durante la operación de la grúa.",
 		],
 		methodology: [
-			"La metodología general de enseñanza será teórico-experiencial, incluyendo las siguientes actividades: charlas expositivas, donde el relator expondrá los temas y contenidos de acuerdo con el programa establecido, incentivando la participación a través de preguntas, debates y discusiones. Se utilizarán elementos de apoyo audio visual, y ejercicios aplicados a situaciones reales. Además, se realizarán prácticas en terreno con el objetivo de que los participantes apliquen los procedimientos preestablecidos para la operación y conducción de grúas horquilla",
+			"La metodología general de enseñanza será teórico-experiencial, incluyendo las siguientes actividades: charlas expositivas, donde el relator expondrá los temas y contenidos de acuerdo con el programa establecido, incentivando la participación a través de preguntas, debates y discusiones. Se utilizarán elementos de apoyo audiovisual, y ejercicios aplicados a situaciones reales. Además, se realizarán prácticas en terreno con el objetivo de que los participantes apliquen los procedimientos preestablecidos para la operación y conducción de grúas horquilla",
 		],
 	},
 	"curso-operacion-segura-de-camion-pluma": {
@@ -241,13 +241,13 @@ export const courses: Record<string, OtecCourse> = {
 			"3.1.-Responsabilidades del operador del equipo",
 			"3.2.-Responsabilidades del señalador o rigger",
 			"3.3.-Responsabilidades del eslingador",
-			"3.4Responsabilidades del supervisor de izaje",
+			"3.4.-Responsabilidades del supervisor de izaje",
 		],
 		practicalContent: [
 			"Durante el entrenamiento, nos enfocamos en que el operador de Camión Pluma adquiera un conocimiento detallado del equipo, comprenda sus capacidades y limitaciones, además de las instrucciones para operarlo de forma segura, mejorando la protección tanto propia como la de sus compañeros en el entorno laboral.",
 		],
 		methodology: [
-			"La capacitación se realizará en dos módulos. El módulo teórico se llevará a cabo en la sala de clases o mediante e-learning, con apoyo de material visual. El módulo práctico se desarrollará en estructuras situadas en nuestro campo de entrenamiento, tales como torres ventadas, torres auto- soportadas, andamios, entre otras.",
+			"La capacitación se realizará en dos módulos. El módulo teórico se llevará a cabo en la sala de clases o mediante e-learning, con apoyo de material visual. El módulo práctico se desarrollará en estructuras situadas en nuestro campo de entrenamiento, tales como torres venteadas, torres autosoportadas, andamios, entre otras.",
 		],
 	},
 	"protocolos-de-trabajo-de-brigadas-de-emergencia": {
@@ -307,7 +307,7 @@ export const courses: Record<string, OtecCourse> = {
 	"prevencion-de-riesgos-laborales-segun-decreto-supremo-n44-2023": {
 		id: 6,
 		slug: "prevencion-de-riesgos-laborales-segun-decreto-supremo-n44-2023",
-		title: "PREVENCION DE RIESGOS LABORALES SEGUN DECRETO SUPREMO N°44/2023",
+		title: "PREVENCIÓN DE RIESGOS LABORALES SEGÚN DECRETO SUPREMO N°44/2023",
 		images: ["prevencion-de-riesgos-laborales-segun-decreto-supremo-n44-2023.jpg"],
 		competencies: [
 			"Fortalecer las competencias preventivas de los trabajadores en el reconocimiento, evaluación y control de riesgos laborales, de acuerdo con el Decreto Supremo N° 44/2023 del Ministerio del Trabajo y Previsión Social.",
@@ -329,26 +329,26 @@ export const courses: Record<string, OtecCourse> = {
 			"MÓDULO 1: Introducción a la Prevención de Riesgos (1 hora)",
 			"Marco legal: D.S. N° 44 y Ley N° 16.744",
 			"Definición de riesgo, peligro y daño",
-			"MÓDULO 2 : Identificación de Peligros y Evaluación de Riesgos (1.5 horas)",
+			"MÓDULO 2: Identificación de Peligros y Evaluación de Riesgos (1.5 horas)",
 			"Factores de riesgo físicos, químicos, ergonómicos y mecánicos",
 			"Aplicación de casos reales IRL",
 			"Análisis práctico de la matriz de riesgos de la empresa",
 			"Casos críticos: actividades de descarga de material, caídas a mismo nivel y sobreesfuerzos",
-			"MÓDULO 3 : Medidas Preventivas y Procedimientos de Trabajo Seguro (1.5 horas)",
+			"MÓDULO 3: Medidas Preventivas y Procedimientos de Trabajo Seguro (1.5 horas)",
 			"Control de riesgos",
 			"Uso adecuado de EPP",
 			"Procedimientos seguros del IRL",
 			"Revisión de medidas de control aplicadas a los riesgos con puntaje mayor a 30 en la matriz",
-			"MÓDULO 4 :Plan de Emergencia y Desastres ( 1 hora)",
+			"MÓDULO 4: Plan de Emergencia y Desastres (1 hora)",
 			"Protocolos internos Roles y responsabilidades",
 			"Coordinación entre APR, supervisor y capataz ante situaciones de riesgo",
-			"MÓDULO 5 : Señalética y Prevención de Incendios (1 hora)",
+			"MÓDULO 5: Señalética y Prevención de Incendios (1 hora)",
 			"Reconocimiento de señales",
 			"Tipos de extintores y su uso",
-			"MÓDULO 6 : Prestaciones de la Ley 16.744 y Canales de Denuncia (1 hora)",
+			"MÓDULO 6: Prestaciones de la Ley 16.744 y Canales de Denuncia (1 hora)",
 			"Acceso a prestaciones",
 			"Procedimiento de denuncia",
-			"MÓDULO 7 : Evaluación Final y Retroalimentación (1 hora)",
+			"MÓDULO 7: Evaluación Final y Retroalimentación (1 hora)",
 			"Acceso a prestaciones",
 			"Prueba escrita",
 			"Reflexión grupal con análisis de casos de la matriz",
@@ -395,11 +395,11 @@ export const courses: Record<string, OtecCourse> = {
 			"Desarrollo de estrategias para liderar equipos mediante una comunicación eficiente.",
 		],
 		practicalContent: [
-			"Jornada de coaching organizacional donde se resumen los temas indicado en los objetivos, haciendo énfasis con dinámicas que permitan el trabajo en base a la comunicación efectiva y asertiva y el trabajo de las emociones desde la perspectiva del liderazgo.",
+			"Jornada de coaching organizacional donde se resumen los temas indicados en los objetivos, haciendo énfasis con dinámicas que permitan el trabajo en base a la comunicación efectiva y asertiva y el trabajo de las emociones desde la perspectiva del liderazgo.",
 		],
 		methodology: [
 			"La capacitación se realizará en dos módulos.",
-			"La teoría se llevará a cabo a travez del manual e- Learning con apoyo de material audiovisual. La práctica se desarrollará en  las dependencias del cliente",
+			"La teoría se llevará a cabo a través del manual e-Learning con apoyo de material audiovisual. La práctica se desarrollará en las dependencias del cliente",
 		],
 	},
 	"estrategias-para-fortalecer-el-liderazgo-efectivo": {
@@ -422,20 +422,20 @@ export const courses: Record<string, OtecCourse> = {
 		],
 		theoreticalContent: [
 			"Fundamentos del Liderazgo:",
-			"Conceptualización. - Objetivos Del Liderazgo. - El Rol Del Supervisor O Lider. - Características Del Lider. - Habilidades Del Líder - Funciones Del Lider. - Principios Del Liderazgo - Estilos De Liderazgo - Los Diez Mandamientos Del Lider - Técnicas De Liderazgo.",
+			"Conceptualización. - Objetivos Del Liderazgo. - El Rol Del Supervisor O Líder. - Características Del Líder. - Habilidades Del Líder - Funciones Del Líder. - Principios Del Liderazgo - Estilos De Liderazgo - Los Diez Mandamientos Del Líder - Técnicas De Liderazgo.",
 			"Inteligencia Emocional y Liderazgo:",
-			"Influencia De Emociones En El Liderazgo- Vínculo Emocional Y Liderazgo - Impacto De La Inteligencia Emocional - Entrenamiento De Inteligencia Emocional .",
+			"Influencia De Emociones En El Liderazgo - Vínculo Emocional Y Liderazgo - Impacto De La Inteligencia Emocional - Entrenamiento De Inteligencia Emocional.",
 			"Desarrollo de Competencias Emocionales:",
-			"Entrenamiento De Competencias Emocionales Jefe Versus Líder - Convertirse En Líder- Aprendizaje EmocionalAutoconocimiento",
+			"Entrenamiento De Competencias Emocionales Jefe Versus Líder - Convertirse En Líder- Aprendizaje Emocional - Autoconocimiento",
 			"Competencias Directivas:",
-			"Clasificación De Las Competencias Directivas.- Autogestión. - Competencias Sociales Del Lider. - El Lider Frente A La Adversidad (Resiliencia). - Gestión De Las Emociones",
+			"Clasificación De Las Competencias Directivas.- Autogestión. - Competencias Sociales Del Líder. - El Líder Frente A La Adversidad (Resiliencia). - Gestión De Las Emociones",
 		],
 		practicalContent: [
-			"Jornada de coaching organizacional donde se resumen los temas indicado en los objetivos, haciendo énfasis con dinámicas que permitan el trabajo en base a Fundamentos del liderzgo y el trabajo de las emociones desde la perspectiva del liderazgo.",
+			"Jornada de coaching organizacional donde se resumen los temas indicados en los objetivos, haciendo énfasis con dinámicas que permitan el trabajo en base a Fundamentos del liderazgo y el trabajo de las emociones desde la perspectiva del liderazgo.",
 		],
 		methodology: [
 			"La capacitación se realizará en dos módulos.",
-			"La teoría se llevará a cabo a travez del manual e- Learning con apoyo de material audiovisual. La práctica se desarrollará en las dependencias del cliente.",
+			"La teoría se llevará a cabo a través del manual e-Learning con apoyo de material audiovisual. La práctica se desarrollará en las dependencias del cliente.",
 		],
 	},
 	"maniobras-y-operacion-en-red-bt-mt-y-subterraneas": {
@@ -453,10 +453,10 @@ export const courses: Record<string, OtecCourse> = {
 			"Manejo de lectoescritura, mayores de 18 años, salud compatible en altura física y/o geográfica según corresponda",
 		],
 		theoreticalContent: [
-			"Normativa de Seguridad Vigente: Exploraciónde las regulaciones y normas de seguridadactuales que rigen las operaciones en redesde media tensión para garantizar el",
+			"Normativa de Seguridad Vigente: Exploración de las regulaciones y normas de seguridad actuales que rigen las operaciones en redes de media tensión para garantizar el",
 			"cumplimiento y la seguridad en el trabajo.",
 			"Estadísticas: Análisis de estadísticas y datos relacionados con incidentes y accidentes en redes de media tensión, con el objetivo de comprender los riesgos y mejorar las prácticas de seguridad.",
-			"Electricidad: Fundamentos de electricidad,. incluyendo conceptos clave y principios de la. teoría eléctrica que son fundamentales para. la comprensión de las operaciones en redes de media tensión.",
+			"Electricidad: Fundamentos de electricidad, incluyendo conceptos clave y principios de la teoría eléctrica que son fundamentales para la comprensión de las operaciones en redes de media tensión.",
 			"Riesgos Eléctricos: Identificación y evaluación de los riesgos eléctricos asociados con las operaciones en redes de media tensión, junto con estrategias para minimizarlos.",
 			"NFPA 70E: Revisión detallada de los estándares y directrices establecidos por la NFPA 70E (Norma para la Seguridad Eléctrica en Lugares de Trabajo) para garantizar un entorno de trabajo seguro.",
 			"Procedimientos de Trabajo Seguro: Desarrollo y práctica de procedimientos de trabajo seguro específicos para la realización de maniobras y operaciones en redes de media tensión",
@@ -467,7 +467,7 @@ export const courses: Record<string, OtecCourse> = {
 			"Equipos de Protección Personal (EPP): Identificación y uso adecuado de EPP, como guantes aislantes, cascos, gafas de seguridad, entre otros, para protegerse de los riesgos eléctricos.",
 		],
 		methodology: [
-			"El curso se ha diseñado cuidadosamente para garantizar una experiencia de aprendizaje efectiva y participativa, permitiendo a los participantes adquirir los conocimientos y habilidades necesarias para realizar maniobras seguras en sistemas eléctricos de media tensión.",
+			"El curso se ha diseñado cuidadosamente para garantizar una experiencia de aprendizaje efectiva y participativa, permitiendo a los participantes adquirir los conocimientos y habilidades necesarios para realizar maniobras seguras en sistemas eléctricos de media tensión.",
 		],
 	},
 	"operacion-de-apilador-electrico": {
@@ -494,13 +494,13 @@ export const courses: Record<string, OtecCourse> = {
 			"Trabajos en superficies inclinadas.",
 			"Trabajos en superficies resbalosas o congeladas.",
 			"Procedimientos de cargado/descargado.",
-			"Procedimientos generales de conducción de Apilador Electrico",
+			"Procedimientos generales de conducción de Apilador Eléctrico",
 		],
 		theoreticalContent: [
-			"El contenido práctico de un curso de apilador Electrico se enfoca en familiarizar a los participantes con el equipo y sus controles, así como en desarrollar habilidades de manejo y maniobras precisas. Durante el curso, se realizan ejercicios y simulaciones de situaciones laborales para que los participantes puedan aplicar los conocimientos adquiridos. Se hace hincapié en prácticas seguras, prevención de riesgos y cumplimiento de normas de seguridad durante la operación del apilador.",
+			"El contenido práctico de un curso de apilador Eléctrico se enfoca en familiarizar a los participantes con el equipo y sus controles, así como en desarrollar habilidades de manejo y maniobras precisas. Durante el curso, se realizan ejercicios y simulaciones de situaciones laborales para que los participantes puedan aplicar los conocimientos adquiridos. Se hace hincapié en prácticas seguras, prevención de riesgos y cumplimiento de normas de seguridad durante la operación del apilador.",
 		],
 		practicalContent: [
-			"La metodología general de enseñanza será teórico-experiencial, incluyendo las siguientes actividades: charlas expositivas, donde el relator expondrá los temas y contenidos de acuerdo con el programa establecido, incentivando la participación a través de preguntas, debates y discusiones. Se utilizarán elementos de apoyo audio visual, y ejercicios aplicados a situaciones reales. Además, se realizarán prácticas en terreno con el objetivo de que los participantes apliquen los procedimientos preestablecidos para la operación y conducción de Apilador Electrico.",
+			"La metodología general de enseñanza será teórico-experiencial, incluyendo las siguientes actividades: charlas expositivas, donde el relator expondrá los temas y contenidos de acuerdo con el programa establecido, incentivando la participación a través de preguntas, debates y discusiones. Se utilizarán elementos de apoyo audiovisual, y ejercicios aplicados a situaciones reales. Además, se realizarán prácticas en terreno con el objetivo de que los participantes apliquen los procedimientos preestablecidos para la operación y conducción de Apilador Eléctrico.",
 		],
 		methodology: [],
 	},
@@ -510,10 +510,10 @@ export const courses: Record<string, OtecCourse> = {
 		title: "RIGGER BAJO TONELAJE",
 		images: ["rigger-bajo-tonelaje.jpg"],
 		competencies: [
-			"Al finalizar el curso de Rigger, los participantes serán capaces de desarrollar competencias clave para llevar a cabo operaciones de izaje de cargas de manera segura y eficiente. Esto incluye un profundo conocimiento de las normativas locales y regulaciones pertinentes, así como la capacidad de planificar y ejecutar operaciones de izaje, operar equipos de elevación con destreza, gestionar riesgos y resolver problemas en situaciones desafiantes. Además adquirirán habilidades de comunicación y trabajo en equipo para colaborar efectivamente en entornos laborales, promoverán la conciencia ambiental y actuaran con ética y responsabilidad profesional en todas sus actividades de Rigger.",
+			"Al finalizar el curso de Rigger, los participantes serán capaces de desarrollar competencias clave para llevar a cabo operaciones de izaje de cargas de manera segura y eficiente. Esto incluye un profundo conocimiento de las normativas locales y regulaciones pertinentes, así como la capacidad de planificar y ejecutar operaciones de izaje, operar equipos de elevación con destreza, gestionar riesgos y resolver problemas en situaciones desafiantes. Además adquirirán habilidades de comunicación y trabajo en equipo para colaborar efectivamente en entornos laborales, promoverán la conciencia ambiental y actuarán con ética y responsabilidad profesional en todas sus actividades de Rigger.",
 		],
 		directedTo: [
-			"Colaboradores que , según sus labores, requieren realizar trabajos en izaje y rigger con cargas menores a 20 Toneladas",
+			"Colaboradores que, según sus labores, requieren realizar trabajos en izaje y rigger con cargas menores a 20 Toneladas",
 		],
 		preRequisites: [
 			"Manejo de lectoescritura.",
@@ -526,10 +526,10 @@ export const courses: Record<string, OtecCourse> = {
 			"Prácticas de seguridad en el entorno laboral.",
 			"Identificación y prevención de riesgos en operaciones de izaje.",
 			"Equipos de protección personal (EPP) y su importancia.",
-			"Selección adecuada de quipos de izaje.",
+			"Selección adecuada de equipos de izaje.",
 			"Cálculo de capacidades y carga de trabajo segura.",
 			"Evaluación y gestión de riesgos en la planificación de izajes.",
-			"Manejo seguro de grúas ,polipastos , aparejos y otros equipos.",
+			"Manejo seguro de grúas, polipastos, aparejos y otros equipos.",
 			"Técnicas de enganche y desenganche de cargas.",
 			"Control preciso durante el levantamiento de cargas.",
 			"Importancia de la comunicación efectiva en el sitio de cargas.",
@@ -540,16 +540,16 @@ export const courses: Record<string, OtecCourse> = {
 			"Toma de decisiones efectiva durante situaciones inesperadas",
 		],
 		practicalContent: [
-			"Inspección de equipos y herramientas .",
+			"Inspección de equipos y herramientas.",
 			"Procedimientos de Enganche y Desenganche.",
 			"Nudos y Anclajes.",
-			"Manejo de cargas de bajo 20 toneladas.",
+			"Manejo de cargas bajo 20 toneladas.",
 			"Simulaciones de Izaje.",
 			"Ascenso, descenso y posicionamiento.",
 			"Seguridad y respuesta a emergencias.",
 		],
 		methodology: [
-			"Clases Teóricas : Se proporcionará una sólida base teórica, incluyendo el conocimiento de normativas y regulaciones, así como conceptos fundamentales relacionados con la elevación de cargas de bajo tonelaje (menor a 20.000 Kg.) Estudios de caso : Se analizaran casos reales de operaciones de izaje, lo que ayudara a los participantes a comprender y abordar desafios especificos que puedan surgir en el campo. Simulaciones: Los participantes se enfrentaran a situaciones simuladas que requieran la planificacion y ejecución de operaciones de izaje, lo que les permitira desarrollar habilidades de toma de deciciones bajo presion",
+			"Clases Teóricas: Se proporcionará una sólida base teórica, incluyendo el conocimiento de normativas y regulaciones, así como conceptos fundamentales relacionados con la elevación de cargas de bajo tonelaje (menor a 20.000 Kg.). Estudios de caso: Se analizarán casos reales de operaciones de izaje, lo que ayudará a los participantes a comprender y abordar desafíos específicos que puedan surgir en el campo. Simulaciones: Los participantes se enfrentarán a situaciones simuladas que requieran la planificación y ejecución de operaciones de izaje, lo que les permitirá desarrollar habilidades de toma de decisiones bajo presión",
 		],
 	},
 	"tecnica-control-riesgos-electricos-nfpa-70e": {
@@ -625,20 +625,20 @@ export const courses: Record<string, OtecCourse> = {
 			"Mantenimiento Preventivo: Capacítate en el mantenimiento básico y preventivo para prolongar la vida útil de tu máquina",
 			"Seguridad en el Trabajo: Adquiere conocimientos para usar la motosierra de manera segura, minimizando riesgos",
 			"Técnicas Especializadas: Domina técnicas de trabajo específicas como volteo, roce y desarme en diferentes aplicaciones",
-			"CONSTRUCCION DE LINEAS DE PREVENCION: Terreno Plano, Pendiente, etc. Tipos de Combustibles",
-			"LOCALIZACION: Reconocimiento del Área. Combustibles. Topografía",
+			"CONSTRUCCIÓN DE LÍNEAS DE PREVENCIÓN: Terreno Plano, Pendiente, etc. Tipos de Combustibles",
+			"LOCALIZACIÓN: Reconocimiento del Área. Combustibles. Topografía",
 			"PROCEDIMIENTOS DE TRABAJO: VOLTEO: Efectuar Corte de Dirección, Caída, Inclinado, etc. Herramientas",
 			"TROZADO: Árboles en Posición Normal, Suspendida, Apoyado. Normas de Seguridad. Técnica de Trabajo. Cuerpo respecto al Trabajo. Técnica básica a utilizar",
-			"CARACTERISTICAS DE LA MOTOSIERRA Y PELIGROS ASOCIADOS: Energía, cargas mecánicas, tipologías de riesgos, y accidentes, incendio. Norma de la motosierra y su mantención. Arranque. Refrigeración. Combustible. Seguridad. Embrague. Eléctrica. Motor. Partes. Función. Cuidados y Mantención",
+			"CARACTERÍSTICAS DE LA MOTOSIERRA Y PELIGROS ASOCIADOS: Energía, cargas mecánicas, tipologías de riesgos, y accidentes, incendio. Norma de la motosierra y su mantención. Arranque. Refrigeración. Combustible. Seguridad. Embrague. Eléctrica. Motor. Partes. Función. Cuidados y Mantención",
 		],
 		practicalContent: [
-			"APARATO CORTANTE Y SU MANTENCION: Barra. Cadena. Piñón",
-			"ACCION INSEGURA Y CONDICION INSEGURA. MEDIDAS DE CONTROL Y PROCEDIMIENTOS DE TRABAJO SEGURO. Unidades Funcionales. Elementos de Protección. Reglaje. Cuidados. SISTEMAS DE BLOQUEO (DISPOSITIVOS, ETIQUETADO, ENTRENAMIENTO Y MANEJO)",
-			"Factores y efectos potenciales del uso de motosierra en el aspecto físico de la persona (formas, lesiones, contacto con combustible, peligros de inflamabilidad, etc)",
-			"EQUIPOS DE PROTECCION PERSONAL",
-			"ANALISIS DE RIESGOS Y MEDIDAS DE SEGURIDAD OCUPACIONAL. Normas de prevención de riesgos de Accidentes. Medidas de Prevención. Elementos de Protección. Procedimientos de Trabajo Seguro",
+			"APARATO CORTANTE Y SU MANTENCIÓN: Barra. Cadena. Piñón",
+			"ACCIÓN INSEGURA Y CONDICIÓN INSEGURA. MEDIDAS DE CONTROL Y PROCEDIMIENTOS DE TRABAJO SEGURO. Unidades Funcionales. Elementos de Protección. Reglaje. Cuidados. SISTEMAS DE BLOQUEO (DISPOSITIVOS, ETIQUETADO, ENTRENAMIENTO Y MANEJO)",
+			"Factores y efectos potenciales del uso de motosierra en el aspecto físico de la persona (formas, lesiones, contacto con combustible, peligros de inflamabilidad, etc.)",
+			"EQUIPOS DE PROTECCIÓN PERSONAL",
+			"ANÁLISIS DE RIESGOS Y MEDIDAS DE SEGURIDAD OCUPACIONAL. Normas de prevención de riesgos de Accidentes. Medidas de Prevención. Elementos de Protección. Procedimientos de Trabajo Seguro",
 			"ALMACENAMIENTO DE LA MOTOSIERRA: Normas Técnicas",
-			"Actividades Prácticas de despeje, volteo, trozado, desarme, otros. Supervisencia equipos para protección personal, rescaten contextos de accidentes por uso de motosierra, maniobras de reanimación",
+			"Actividades Prácticas de despeje, volteo, trozado, desarme, otros. Supervivencia equipos para protección personal, rescate en contextos de accidentes por uso de motosierra, maniobras de reanimación",
 		],
 		methodology: [
 			"El curso combinará sesiones teóricas con actividades prácticas en un entorno controlado y seguro",
@@ -667,7 +667,7 @@ export const courses: Record<string, OtecCourse> = {
 			"Salud compatible con la altura física y/o geográfica según corresponda",
 		],
 		theoreticalContent: [
-			"Normas Nacionales, normas Internacionales, decretos complementarios de la Ley 16.744 en materias de seguridad en altura (Circular 3335 SUSESO, NCh 1258, OSHA 2-1.29, OSHA 29 CFR 1926, guía técnica ISP 1031, DS n°40, DS n°594, Normativa Europea EN 361-813-358., Normativa Americana ANSI Z359 Protección de caídas)",
+			"Normas Nacionales, normas Internacionales, decretos complementarios de la Ley 16.744 en materias de seguridad en altura (Circular 3335 SUSESO, NCh 1258, OSHA 2-1.29, OSHA 29 CFR 1926, guía técnica ISP 1031, DS n°40, DS n°594, Normativa Europea EN 361-813-358, Normativa Americana ANSI Z359 Protección de caídas)",
 			"Identificación de peligros, evaluación y control de riesgos en altura",
 			"Causas, probabilidad y consecuencias de los accidentes en altura. Procedimientos de trabajo en altura",
 			"Sistema de retención, sistema de sujeción, sistemas anticaídas",
@@ -687,8 +687,8 @@ export const courses: Record<string, OtecCourse> = {
 			"Ascenso y descenso de estructuras",
 		],
 		methodology: [
-			"La capacitación se realizara en dos módulos. La Teoría se llevara a cabo en la sala de clases o en línea, con el apoyo de material audiovisual",
-			"La práctica se desarrollara en estructuras ubicadas en nuestro campo de entrenamiento techado sobre andamios y estructuras metálicas autosoportadas diseñadas para la simulación de los distintos tipos de trabajo en altura",
+			"La capacitación se realizará en dos módulos. La Teoría se llevará a cabo en la sala de clases o en línea, con el apoyo de material audiovisual",
+			"La práctica se desarrollará en estructuras ubicadas en nuestro campo de entrenamiento techado sobre andamios y estructuras metálicas autosoportadas diseñadas para la simulación de los distintos tipos de trabajo en altura",
 		],
 	},
 	"tecnicas-trabajo-altura": {
@@ -740,8 +740,8 @@ export const courses: Record<string, OtecCourse> = {
 			"Ejercicios de rescate en altura sobre estructuras con muñeco de entrenamiento",
 		],
 		methodology: [
-			"La capacitación se realizara en dos módulos. La Teoría se llevara a cabo en la sala de clases o en línea, con el apoyo de material audiovisual",
-			"La práctica se desarrollara en estructuras ubicadas en nuestro campo de entrenamiento techado sobre andamios y estructuras metálicas autosoportadas diseñadas para la simulación de los distintos tipos de trabajo en altura",
+			"La capacitación se realizará en dos módulos. La Teoría se llevará a cabo en la sala de clases o en línea, con el apoyo de material audiovisual",
+			"La práctica se desarrollará en estructuras ubicadas en nuestro campo de entrenamiento techado sobre andamios y estructuras metálicas autosoportadas diseñadas para la simulación de los distintos tipos de trabajo en altura",
 		],
 	},
 	"tecnicas-trabajo-espacios-confinados": {
@@ -768,7 +768,7 @@ export const courses: Record<string, OtecCourse> = {
 			"Salud compatible con la actividad a desarrollar",
 		],
 		theoreticalContent: [
-			"Normas Nacionales, normas Internacional, decretos de la Ley 16.744 en materias de seguridad en altura (circular 3335 SUSESO, Nch 1258 2.1.2.9 CFR 1926, guía técnica ISP. DS N°40, DS N° 954, Normativa Europea EN 361-813-358, Normativa Americana ANSI Z359. Protección de caídas",
+			"Normas Nacionales, normas Internacionales, decretos de la Ley 16.744 en materias de seguridad en altura (circular 3335 SUSESO, Nch 1258 2.1.2.9 CFR 1926, guía técnica ISP. DS N°40, DS N° 954, Normativa Europea EN 361-813-358, Normativa Americana ANSI Z359. Protección de caídas)",
 			"Principios de espacios confinados",
 			"Tipos y Características de espacios confinados",
 			"Clasificación de espacios confinados. Riesgos y peligros asociados al trabajo en espacios confinados",
@@ -785,8 +785,8 @@ export const courses: Record<string, OtecCourse> = {
 			"Ingreso mediante escalas y trípodes para espacios confinados",
 		],
 		methodology: [
-			"La capacitación se realizara en dos módulos. La Teoría se llevara a cabo en la sala de clases o en línea, con el apoyo de material audiovisual",
-			"La práctica se desarrollara en estructuras ubicadas en nuestro campo de entrenamiento techado diseñado para la simulación de espacios confinados con trípode de rescate y procedimientos de ingreso a diferentes tipos de espacios confinados",
+			"La capacitación se realizará en dos módulos. La Teoría se llevará a cabo en la sala de clases o en línea, con el apoyo de material audiovisual",
+			"La práctica se desarrollará en estructuras ubicadas en nuestro campo de entrenamiento techado diseñado para la simulación de espacios confinados con trípode de rescate y procedimientos de ingreso a diferentes tipos de espacios confinados",
 		],
 	},
 	"tecnicas-trabajo-postacion": {
@@ -813,7 +813,7 @@ export const courses: Record<string, OtecCourse> = {
 			"Salud compatible con la altura física y/o geográfica según corresponda",
 		],
 		theoreticalContent: [
-			"Normas Nacionales, normas Internacionales, decretos complementarios de la Ley 16.744 en materia de seguridad en altura (circular 3335 SUSESO, Nch 1258 OSHA 2-1.29, OSHA 29 CFR1926, guía técnica ISP 1031, DS n°40, DS n°594, Normativa Europea EN 361-813-358)",
+			"Normas Nacionales, normas Internacionales, decretos complementarios de la Ley 16.744 en materia de seguridad en altura (circular 3335 SUSESO, Nch 1258 OSHA 2-1.29, OSHA 29 CFR 1926, guía técnica ISP 1031, DS n°40, DS n°594, Normativa Europea EN 361-813-358)",
 			"Identificación de peligros, evaluación y control de riesgos en altura",
 			"Causas, probabilidad y consecuencias de los accidentes en altura",
 			"Procedimientos de trabajo en postación",
@@ -832,8 +832,8 @@ export const courses: Record<string, OtecCourse> = {
 			"Trabajos de rescate y autorrescate en simulador de Postación",
 		],
 		methodology: [
-			"La capacitación se realizara en dos módulos. La Teoría se llevara a cabo en la sala de clases o en línea, con el apoyo de material audiovisual",
-			"La práctica desarrollara en estructuras ubicadas en nuestro campo de entrenamiento techado con escalas y estructuras metálicas autosoportadas diseñadas para la simulación de los trabajos en postación",
+			"La capacitación se realizará en dos módulos. La Teoría se llevará a cabo en la sala de clases o en línea, con el apoyo de material audiovisual",
+			"La práctica se desarrollará en estructuras ubicadas en nuestro campo de entrenamiento techado con escalas y estructuras metálicas autosoportadas diseñadas para la simulación de los trabajos en postación",
 		],
 	},
 	"tecnicas-montaje-andamios": {
@@ -863,7 +863,7 @@ export const courses: Record<string, OtecCourse> = {
 			"Sistema de retención, sistema de sujeción, sistemas anticaídas",
 			"Reconocimiento de un sistema anticaídas: equipos y materiales, elementos de protección personal y colectivos",
 			"Factor de caída, cálculo de espacio libre de caída y fuerza de impacto en trabajos en altura",
-			"Uso de sistema anticaídas y autorescate",
+			"Uso de sistema anticaídas y autorrescate",
 			"Sistemas, dispositivos y puntos de anclaje para trabajos sobre andamios",
 			"Inspección de equipos, materiales, ambiente e inspección cruzada",
 			"Selección, uso correcto y mantenimiento de los equipos de protección personal y colectivos",
@@ -905,7 +905,7 @@ export const courses: Record<string, OtecCourse> = {
 			"Salud compatible con el trabajo a realizar",
 		],
 		theoreticalContent: [
-			"Decretos complementarios de la Ley 16.744 en materias de seguridad (DS n°40, DS n°594), Ley20123 (circular 3335 SUSESO), N.F.P.A 70E",
+			"Decretos complementarios de la Ley 16.744 en materias de seguridad (DS n°40, DS n°594), Ley 20.123 (circular 3335 SUSESO), N.F.P.A 70E",
 			"Conceptos básicos de electricidad (circuitos y sus componentes)",
 			"Identificación de peligros, evaluación y control de riesgos eléctricos en instalaciones subterráneas y en altura",
 			"Causas, probabilidad y consecuencias de los accidentes por choque eléctrico",
@@ -925,8 +925,8 @@ export const courses: Record<string, OtecCourse> = {
 			"Mediciones eléctricas en circuitos con maquetas",
 		],
 		methodology: [
-			"La capacitación se realizara en dos módulos. La Teoría se llevara a cabo en la sala de clases o en línea, con el apoyo de material audiovisual, con ejemplos cotidianos y reales basados en la normativa y procedimientos de trabajo con riesgos eléctricos",
-			"La práctica se desarrollara en maquetas y simuladores de rectificación de corrientes de AC/DC, sobre consumo en disyuntor, medición, con amperímetro de multitester, circuitos de AC y cables eva. Todo dentro de nuestro campo de entrenamiento techado. Además, se podrán desplazar algunos simuladores a las instalaciones del cliente",
+			"La capacitación se realizará en dos módulos. La Teoría se llevará a cabo en la sala de clases o en línea, con el apoyo de material audiovisual, con ejemplos cotidianos y reales basados en la normativa y procedimientos de trabajo con riesgos eléctricos",
+			"La práctica se desarrollará en maquetas y simuladores de rectificación de corrientes de AC/DC, sobre consumo en disyuntor, medición, con amperímetro de multitester, circuitos de AC y cables eva. Todo dentro de nuestro campo de entrenamiento techado. Además, se podrán desplazar algunos simuladores a las instalaciones del cliente",
 		],
 	},
 	"tecnicas-trabajo-techumbre-azoteas": {
@@ -964,7 +964,7 @@ export const courses: Record<string, OtecCourse> = {
 			"Revisión y colocación de arnés, inspección cruzada",
 			"Ejercicios de suspensión controlada",
 			"Ascenso y descenso de estructuras",
-			"Instalación de línea de vida Horizonal",
+			"Instalación de línea de vida Horizontal",
 		],
 		methodology: [
 			"La capacitación se realizará en dos módulos",
@@ -984,7 +984,7 @@ export const courses: Record<string, OtecCourse> = {
 			"Aplicar los procedimientos internos establecidos",
 		],
 		directedTo: [
-			"Colaboradores de la empresa independiente de su labor, deben ser entrenados en el uso y manejo de extintores",
+			"Colaboradores de la empresa independientemente de su labor, deben ser entrenados en el uso y manejo de extintores",
 			"Este curso cumple con el DS N° 594 Art. 48",
 		],
 		preRequisites: [

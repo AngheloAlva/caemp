@@ -16,7 +16,7 @@ export const serviciosCrecimiento = [
 
 export const otecConfig: HeaderConfig = {
 	logo: ["/images/logo/logo-o-black.png"],
-	brandName: "Capacitacion y Entrenamiento",
+	brandName: "Capacitación y Entrenamiento",
 	lineOfBusiness: "otec",
 	homeLink: "/otec",
 	navItems: [
@@ -35,7 +35,7 @@ export const otecConfig: HeaderConfig = {
 
 export const crecimientoConfig: HeaderConfig = {
 	logo: ["/images/logo/logo-c-black.png"],
-	brandName: "Formacion y Coaching",
+	brandName: "Formación y Coaching",
 	lineOfBusiness: "crecimiento",
 	homeLink: "/crecimiento",
 	navItems: [
@@ -54,7 +54,7 @@ export const crecimientoConfig: HeaderConfig = {
 
 export const plusConfig: HeaderConfig = {
 	logo: ["/images/logo/logo-p-black.png"],
-	brandName: "Asesoria tecnica y venta de EPP",
+	brandName: "Asesoría técnica y venta de EPP",
 	lineOfBusiness: "plus",
 	homeLink: "/plus",
 	navItems: [

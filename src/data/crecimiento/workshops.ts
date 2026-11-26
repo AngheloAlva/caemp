@@ -155,7 +155,7 @@ export const workshops: Record<string, Workshop> = {
 				contenidos: [
 					"Comunicación en situaciones de tensión",
 					"Negociación colaborativa y búsqueda de acuerdos",
-					"Prevención de malos entendidos y rumores internos",
+					"Prevención de malentendidos y rumores internos",
 				],
 			},
 			{
@@ -404,7 +404,7 @@ export const workshops: Record<string, Workshop> = {
 		competencias: [
 			"Comunicación clara, directa y empática.",
 			"Escucha activa y validación emocional.",
-			"Manejo constructivo de conflictos interpersonal.",
+			"Manejo constructivo de conflictos interpersonales.",
 			"Capacidad de contribuir al clima laboral saludable.",
 		],
 		metodologia:
@@ -593,7 +593,7 @@ export const workshops: Record<string, Workshop> = {
 			"Elevar el sentido de contribución y pertenencia dentro del equipo y la organización.",
 		],
 		dirigidoA:
-			"Trabajadores, colaboradores de primera línea, personal operativo y administrativo, mandos medios y líderes que deseen reconectarse con el valor de su labor y promover un entorno laboral con propósito y bienestar",
+			"Trabajadores, colaboradores de primera línea, personal operativo y administrativo, mandos medios y líderes que deseen reconectarse con el valor de su labor y promover un entorno laboral con propósito y bienestar.",
 		requisitosIngreso: [
 			"Mayor de 18 años",
 			"Manejo de lectoescritura",
@@ -746,7 +746,7 @@ export const workshops: Record<string, Workshop> = {
 			"Identificar los hábitos y conductas que generan pérdida de tiempo o dispersión.",
 			"Aplicar técnicas de priorización y organización diaria o semanal.",
 			"Implementar rutinas de foco en tareas críticas y manejo de interrupciones.",
-			"Incorporar estrategias de autocuidado y equilibrio entre vida personal y laboral",
+			"Incorporar estrategias de autocuidado y equilibrio entre vida personal y laboral.",
 		],
 		dirigidoA:
 			"Colaboradores, administrativos, supervisores, mandos medios y profesionales que gestionen múltiples tareas en plazos exigentes, y deseen mejorar su productividad y bienestar integral.",
@@ -785,7 +785,7 @@ export const workshops: Record<string, Workshop> = {
 			{
 				nombre: "Bienestar y Energía Personal",
 				contenidos: [
-					"Pausas activas y microrecuperación energética",
+					"Pausas activas y microrrecuperación energética",
 					"Hábitos saludables para mantener la claridad mental",
 					"Plan personal de productividad sostenible",
 				],
@@ -863,7 +863,7 @@ export const workshops: Record<string, Workshop> = {
 				"Promoción de una cultura de respeto y prevención en el trabajo.",
 			],
 			metodologia:
-				"Clases participativas con enfoque experiencial, combinando exposición dialogada, dinámicas grupales, role playing, análisis de casos y reflexión personal. Se promueve el aprendizaje a través de la vivencia y la integración emocional- cognitiva de los contenidos.",
+				"Clases participativas con enfoque experiencial, combinando exposición dialogada, dinámicas grupales, role playing, análisis de casos y reflexión personal. Se promueve el aprendizaje a través de la vivencia y la integración emocional-cognitiva de los contenidos.",
 			evaluacion: [
 				"Participación activa en dinámicas y actividades grupales.",
 				"Análisis de casos y reflexión aplicada a la realidad laboral.",

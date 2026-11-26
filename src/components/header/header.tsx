@@ -133,7 +133,7 @@ export function Header() {
 								href="#nuestras-empresas"
 								className="flex items-center gap-1 text-sm font-medium text-gray-700 transition-colors hover:text-[#004080]"
 							>
-								Lineas de Negocio
+								Líneas de Negocio
 								<ChevronDown className="h-4 w-4" />
 							</a>
 
@@ -275,7 +275,7 @@ export function Header() {
 									onClick={() => setMobileLineasOpen(!mobileLineasOpen)}
 									className="flex w-full items-center justify-between py-2 text-xs font-semibold text-gray-500"
 								>
-									Lineas de Negocio
+									Líneas de Negocio
 									<ChevronDown
 										className={cn("h-4 w-4 transition-transform", {
 											"rotate-180": mobileLineasOpen,

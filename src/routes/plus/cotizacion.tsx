@@ -93,7 +93,7 @@ function RouteComponent() {
 								<CheckCircle2Icon className="text-primary-green mt-0.5 h-5 w-5 shrink-0" />
 								<div>
 									<p className="font-medium">Soporte Integral</p>
-									<p className="text-muted-foreground text-sm">Acompañamiento post-venta</p>
+									<p className="text-muted-foreground text-sm">Acompañamiento posventa</p>
 								</div>
 							</div>
 						</CardContent>

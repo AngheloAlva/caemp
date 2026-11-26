@@ -62,7 +62,7 @@ function RouteComponent() {
 						<SlideIn direction="left">
 							<div className="flex flex-col justify-center">
 								<p className="mb-6 text-lg leading-relaxed text-gray-700">
-									En <span className="text-primary-purple font-semibold">Crecimiento</span>, parte
+									<span className="text-primary-purple font-semibold">Crecimiento</span>, parte
 									del Grupo CAEMP, potencia el desarrollo profesional y personal mediante programas
 									de capacitación transformadores.
 								</p>

@@ -10,7 +10,7 @@ const testimonials: {
 	{
 		name: "PSS INGENIERÍA",
 		quote:
-			"Los servicios de capacitación de CAEMP destacan por su profesionalismo técnico, rapidez en las respuestas y una gran flexibilidad, cualidades que realmente marcan la diferencia. Estas características han sido clave para elegir a CAEMP como nuestra opción confiable en capacitación",
+			"Los servicios de capacitación de CAEMP destacan por su profesionalismo técnico, rapidez en las respuestas y una gran flexibilidad, cualidades que realmente marcan la diferencia. Estas características han sido clave para elegir a CAEMP como nuestra opción confiable en capacitación.",
 	},
 	{
 		name: "TEISA",
