@@ -1,4 +1,5 @@
 import { Shield, ArrowRight } from "lucide-react"
+import { Link } from "@tanstack/react-router"
 import { motion } from "motion/react"
 
 import { SlideIn } from "@/components/animations/slide-in"
@@ -55,10 +56,10 @@ export default function Hero() {
 									size="lg"
 									className="bg-primary-green hover:bg-primary-green/90 text-white"
 								>
-									<a href="#">
+									<Link to="/plus/productos">
 										Ver Productos
 										<ArrowRight className="h-5 w-5" />
-									</a>
+									</Link>
 								</Button>
 							</motion.div>
 							<motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
@@ -68,7 +69,7 @@ export default function Hero() {
 									variant="outline"
 									className="text-primary-green hover:text-primary-green border-white hover:bg-white"
 								>
-									<a href="#">Solicitar Cotización</a>
+									<Link to="/plus/cotizacion">Solicitar Cotización</Link>
 								</Button>
 							</motion.div>
 						</div>

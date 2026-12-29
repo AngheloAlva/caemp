@@ -1,6 +1,7 @@
 "use client"
 
 import { ArrowRight } from "lucide-react"
+import { Link } from "@tanstack/react-router"
 import { motion } from "motion/react"
 
 import { FadeIn } from "@/components/animations/fade-in"
@@ -23,10 +24,10 @@ export default function Cta() {
 						<div className="flex flex-wrap justify-center gap-4">
 							<motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
 								<Button asChild size="lg" className="text-primary-green bg-white hover:bg-gray-100">
-									<a href="#">
+									<Link to="/plus/cotizacion">
 										Solicitar Cotización
 										<ArrowRight className="ml-2 h-5 w-5" />
-									</a>
+									</Link>
 								</Button>
 							</motion.div>
 							<motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
@@ -36,7 +37,7 @@ export default function Cta() {
 									variant="outline"
 									className="hover:text-primary-green border-white bg-white/10 text-white hover:bg-white"
 								>
-									<a href="#">Contáctanos</a>
+									<Link to="/plus/contacto">Contáctanos</Link>
 								</Button>
 							</motion.div>
 						</div>
